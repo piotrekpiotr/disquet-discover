@@ -1,5 +1,1139 @@
 [
   {
+    "id": "four-tet-ringer-lp-2026-remaster",
+    "type": "ep",
+    "artist": "Four Tet",
+    "title": "Ringer LP (2026 Remaster)",
+    "label": "Text Records",
+    "releaseDate": "2026-12-11",
+    "description": "",
+    "tags": [
+      "electronic"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Four%20Tet%20Ringer%20LP%20(2026%20Remaster)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Four%20Tet%20Ringer%20LP%20(2026%20Remaster)",
+      "soundcloud": "https://soundcloud.com/search?q=Four%20Tet%20Ringer%20LP%20(2026%20Remaster)",
+      "youtube": "https://www.youtube.com/results?search_query=Four%20Tet%20Ringer%20LP%20(2026%20Remaster)",
+      "apple": "https://music.apple.com/us/album/ringer-lp-2026-remaster/6828386038"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/d0/05/64d005ce-db81-c472-0ad7-72885a3c30d1/3663729480576_cover.jpg/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "faltydl-vega",
+    "type": "album",
+    "artist": "FaltyDL",
+    "title": "VEGA",
+    "label": "",
+    "releaseDate": "2026-12-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=FaltyDL%20VEGA&item_type=a",
+      "spotify": "https://open.spotify.com/search/FaltyDL%20VEGA",
+      "soundcloud": "https://soundcloud.com/search?q=FaltyDL%20VEGA",
+      "youtube": "https://www.youtube.com/results?search_query=FaltyDL%20VEGA",
+      "deezer": "https://www.deezer.com/album/1068138791"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": null,
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "oklou-in-waves-original-soundtrack",
+    "type": "album",
+    "artist": "Oklou",
+    "title": "In Waves (Original Soundtrack)",
+    "label": "",
+    "releaseDate": "2026-12-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Oklou%20In%20Waves%20(Original%20Soundtrack)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Oklou%20In%20Waves%20(Original%20Soundtrack)",
+      "soundcloud": "https://soundcloud.com/search?q=Oklou%20In%20Waves%20(Original%20Soundtrack)",
+      "youtube": "https://www.youtube.com/results?search_query=Oklou%20In%20Waves%20(Original%20Soundtrack)",
+      "deezer": "https://www.deezer.com/album/1112097342"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": null,
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "bjork-bjork-orkestral-with-the-hamrahli-choir-live-at-harpa-hall-reykjavik",
+    "type": "album",
+    "artist": "Björk",
+    "title": "Björk Orkestral with the Hamrahlíð Choir (Live at Harpa Hall, Reykjavík)",
+    "label": "",
+    "releaseDate": "2026-11-27",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Bj%C3%B6rk%20Bj%C3%B6rk%20Orkestral%20with%20the%20Hamrahl%C3%AD%C3%B0%20Choir%20(Live%20at%20Harpa%20Hall%2C%20Reykjav%C3%ADk)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Bj%C3%B6rk%20Bj%C3%B6rk%20Orkestral%20with%20the%20Hamrahl%C3%AD%C3%B0%20Choir%20(Live%20at%20Harpa%20Hall%2C%20Reykjav%C3%ADk)",
+      "soundcloud": "https://soundcloud.com/search?q=Bj%C3%B6rk%20Bj%C3%B6rk%20Orkestral%20with%20the%20Hamrahl%C3%AD%C3%B0%20Choir%20(Live%20at%20Harpa%20Hall%2C%20Reykjav%C3%ADk)",
+      "youtube": "https://www.youtube.com/results?search_query=Bj%C3%B6rk%20Bj%C3%B6rk%20Orkestral%20with%20the%20Hamrahl%C3%AD%C3%B0%20Choir%20(Live%20at%20Harpa%20Hall%2C%20Reykjav%C3%ADk)",
+      "deezer": "https://www.deezer.com/album/1115063272"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": null,
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "lorenzo-senni-all-ages",
+    "type": "album",
+    "artist": "Lorenzo Senni",
+    "title": "All Ages",
+    "label": "Warp Records",
+    "releaseDate": "2026-11-20",
+    "description": "",
+    "tags": [
+      "electronic"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Lorenzo%20Senni%20All%20Ages&item_type=a",
+      "spotify": "https://open.spotify.com/search/Lorenzo%20Senni%20All%20Ages",
+      "soundcloud": "https://soundcloud.com/search?q=Lorenzo%20Senni%20All%20Ages",
+      "youtube": "https://www.youtube.com/results?search_query=Lorenzo%20Senni%20All%20Ages",
+      "apple": "https://music.apple.com/us/album/all-ages/6802783748"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/79/95/5b799581-3bb3-6989-0d34-c0ba50424f4b/5056818808715.png/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "four-tet-moma-single-2026-remaster",
+    "type": "single",
+    "artist": "Four Tet",
+    "title": "Moma - Single (2026 Remaster)",
+    "label": "Text Records",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [
+      "electronic"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Four%20Tet%20Moma%20-%20Single%20(2026%20Remaster)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Four%20Tet%20Moma%20-%20Single%20(2026%20Remaster)",
+      "soundcloud": "https://soundcloud.com/search?q=Four%20Tet%20Moma%20-%20Single%20(2026%20Remaster)",
+      "youtube": "https://www.youtube.com/results?search_query=Four%20Tet%20Moma%20-%20Single%20(2026%20Remaster)",
+      "apple": "https://music.apple.com/us/album/moma-single-2026-remaster/6814788513"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/6a/8a/8a6a8a3f-399f-e14e-ddba-e00c67a93ba2/3663729472861_cover.jpg/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "popol-vuh-james-k-ml-buch-lorenzo-senni-the-great-ecstasy-of-woodcarver-steiner-",
+    "type": "album",
+    "artist": "Popol Vuh, james K, ML Buch & Lorenzo Senni",
+    "title": "The Great Ecstasy of Woodcarver Steiner (Original Score & Variations)",
+    "label": "Latency",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [
+      "electronic"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Popol%20Vuh%2C%20james%20K%2C%20ML%20Buch%20%26%20Lorenzo%20Senni%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Popol%20Vuh%2C%20james%20K%2C%20ML%20Buch%20%26%20Lorenzo%20Senni%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "soundcloud": "https://soundcloud.com/search?q=Popol%20Vuh%2C%20james%20K%2C%20ML%20Buch%20%26%20Lorenzo%20Senni%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "youtube": "https://www.youtube.com/results?search_query=Popol%20Vuh%2C%20james%20K%2C%20ML%20Buch%20%26%20Lorenzo%20Senni%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "apple": "https://music.apple.com/us/album/the-great-ecstasy-of-woodcarver-steiner-original/6807446789"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/33/ec/1033eca1-7cc7-5472-c6ef-3e882d61285e/4062548151855.png/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "danny-brown-atrocity-exhibition-10-year-anniversary-edition",
+    "type": "album",
+    "artist": "Danny Brown",
+    "title": "Atrocity Exhibition (10 Year Anniversary Edition)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Danny%20Brown%20Atrocity%20Exhibition%20(10%20Year%20Anniversary%20Edition)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Danny%20Brown%20Atrocity%20Exhibition%20(10%20Year%20Anniversary%20Edition)",
+      "soundcloud": "https://soundcloud.com/search?q=Danny%20Brown%20Atrocity%20Exhibition%20(10%20Year%20Anniversary%20Edition)",
+      "youtube": "https://www.youtube.com/results?search_query=Danny%20Brown%20Atrocity%20Exhibition%20(10%20Year%20Anniversary%20Edition)",
+      "deezer": "https://www.deezer.com/album/1136985301"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/f27a6870ea1b392457ca5f9404bc14bb/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "yagya-mi-nueva-era",
+    "type": "single",
+    "artist": "Yagya",
+    "title": "Mi Nueva Era",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Yagya%20Mi%20Nueva%20Era&item_type=a",
+      "spotify": "https://open.spotify.com/search/Yagya%20Mi%20Nueva%20Era",
+      "soundcloud": "https://soundcloud.com/search?q=Yagya%20Mi%20Nueva%20Era",
+      "youtube": "https://www.youtube.com/results?search_query=Yagya%20Mi%20Nueva%20Era",
+      "deezer": "https://www.deezer.com/album/1123163172"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/63e851498d7f7a7490bbc104658c92dd/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "kosmos-love-radiance-vol-1",
+    "type": "ep",
+    "artist": "KOSMOS",
+    "title": "Love & Radiance, Vol. 1",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=KOSMOS%20Love%20%26%20Radiance%2C%20Vol.%201&item_type=a",
+      "spotify": "https://open.spotify.com/search/KOSMOS%20Love%20%26%20Radiance%2C%20Vol.%201",
+      "soundcloud": "https://soundcloud.com/search?q=KOSMOS%20Love%20%26%20Radiance%2C%20Vol.%201",
+      "youtube": "https://www.youtube.com/results?search_query=KOSMOS%20Love%20%26%20Radiance%2C%20Vol.%201",
+      "deezer": "https://www.deezer.com/album/1146156331"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/f213a1e507aacaa6085a44c858162728/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "dj-boring-waste-another-day-feat-miso-extra",
+    "type": "single",
+    "artist": "DJ Boring",
+    "title": "Waste Another Day (feat. Miso Extra)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=DJ%20Boring%20Waste%20Another%20Day%20(feat.%20Miso%20Extra)&item_type=a",
+      "spotify": "https://open.spotify.com/search/DJ%20Boring%20Waste%20Another%20Day%20(feat.%20Miso%20Extra)",
+      "soundcloud": "https://soundcloud.com/search?q=DJ%20Boring%20Waste%20Another%20Day%20(feat.%20Miso%20Extra)",
+      "youtube": "https://www.youtube.com/results?search_query=DJ%20Boring%20Waste%20Another%20Day%20(feat.%20Miso%20Extra)",
+      "deezer": "https://www.deezer.com/album/1133316681"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/359b4a10967c50f1a43aa384db1b205e/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "ziq-tango-n-vectif-the-complete-sessions",
+    "type": "album",
+    "artist": "µ-Ziq",
+    "title": "Tango N'Vectif (The Complete Sessions)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=%C2%B5-Ziq%20Tango%20N'Vectif%20(The%20Complete%20Sessions)&item_type=a",
+      "spotify": "https://open.spotify.com/search/%C2%B5-Ziq%20Tango%20N'Vectif%20(The%20Complete%20Sessions)",
+      "soundcloud": "https://soundcloud.com/search?q=%C2%B5-Ziq%20Tango%20N'Vectif%20(The%20Complete%20Sessions)",
+      "youtube": "https://www.youtube.com/results?search_query=%C2%B5-Ziq%20Tango%20N'Vectif%20(The%20Complete%20Sessions)",
+      "deezer": "https://www.deezer.com/album/1065512911"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/6a65116474abde3b811e55f316ee8344/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "xang-topgroak",
+    "type": "single",
+    "artist": "Xang",
+    "title": "Topgroak",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Xang%20Topgroak&item_type=a",
+      "spotify": "https://open.spotify.com/search/Xang%20Topgroak",
+      "soundcloud": "https://soundcloud.com/search?q=Xang%20Topgroak",
+      "youtube": "https://www.youtube.com/results?search_query=Xang%20Topgroak",
+      "deezer": "https://www.deezer.com/album/1140851121"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/cd4070cfd4ce000901a181552c6a498e/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "masayoshi-fujita-forest-of-tranquility",
+    "type": "album",
+    "artist": "Masayoshi Fujita",
+    "title": "Forest of Tranquility",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Masayoshi%20Fujita%20Forest%20of%20Tranquility&item_type=a",
+      "spotify": "https://open.spotify.com/search/Masayoshi%20Fujita%20Forest%20of%20Tranquility",
+      "soundcloud": "https://soundcloud.com/search?q=Masayoshi%20Fujita%20Forest%20of%20Tranquility",
+      "youtube": "https://www.youtube.com/results?search_query=Masayoshi%20Fujita%20Forest%20of%20Tranquility",
+      "deezer": "https://www.deezer.com/album/1034548662"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/b1fe21d8bfb222c5b8aea6150ad55d68/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "ml-buch-the-great-ecstasy-of-woodcarver-steiner-original-score-variations",
+    "type": "album",
+    "artist": "ML Buch",
+    "title": "The Great Ecstasy of Woodcarver Steiner (Original Score & Variations)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=ML%20Buch%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)&item_type=a",
+      "spotify": "https://open.spotify.com/search/ML%20Buch%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "soundcloud": "https://soundcloud.com/search?q=ML%20Buch%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "youtube": "https://www.youtube.com/results?search_query=ML%20Buch%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner%20(Original%20Score%20%26%20Variations)",
+      "deezer": "https://www.deezer.com/album/1068079461"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/5e6b3c2594d30c45cddfbc42f30f9b51/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "tiga-silk-scarf-remixes",
+    "type": "single",
+    "artist": "Tiga",
+    "title": "SILK SCARF (Remixes)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Tiga%20SILK%20SCARF%20(Remixes)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Tiga%20SILK%20SCARF%20(Remixes)",
+      "soundcloud": "https://soundcloud.com/search?q=Tiga%20SILK%20SCARF%20(Remixes)",
+      "youtube": "https://www.youtube.com/results?search_query=Tiga%20SILK%20SCARF%20(Remixes)",
+      "deezer": "https://www.deezer.com/album/1138028411"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/cd6f6f730e232234e9276d6b15bf077a/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "matt-proxy-truman",
+    "type": "single",
+    "artist": "Matt Proxy",
+    "title": "TRUMAN",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Matt%20Proxy%20TRUMAN&item_type=a",
+      "spotify": "https://open.spotify.com/search/Matt%20Proxy%20TRUMAN",
+      "soundcloud": "https://soundcloud.com/search?q=Matt%20Proxy%20TRUMAN",
+      "youtube": "https://www.youtube.com/results?search_query=Matt%20Proxy%20TRUMAN",
+      "deezer": "https://www.deezer.com/album/1140787381"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/db9bd8c99052ee3be41bfff014f96131/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "machinedrum-who-remixes",
+    "type": "ep",
+    "artist": "Machinedrum",
+    "title": "WHO (REMIXES)",
+    "label": "",
+    "releaseDate": "2026-11-13",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Machinedrum%20WHO%20(REMIXES)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Machinedrum%20WHO%20(REMIXES)",
+      "soundcloud": "https://soundcloud.com/search?q=Machinedrum%20WHO%20(REMIXES)",
+      "youtube": "https://www.youtube.com/results?search_query=Machinedrum%20WHO%20(REMIXES)",
+      "deezer": "https://www.deezer.com/album/1142559791"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/714468f4fd3f0037772bb0a6e53f307b/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "low-jack-helen-island-lose-my-soul-feat-boukan-records",
+    "type": "single",
+    "artist": "Low Jack & helen island",
+    "title": "Lose My Soul (feat. Boukan Records)",
+    "label": "Boukan Records",
+    "releaseDate": "2026-11-12",
+    "description": "",
+    "tags": [
+      "electronic"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Low%20Jack%20%26%20helen%20island%20Lose%20My%20Soul%20(feat.%20Boukan%20Records)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Low%20Jack%20%26%20helen%20island%20Lose%20My%20Soul%20(feat.%20Boukan%20Records)",
+      "soundcloud": "https://soundcloud.com/search?q=Low%20Jack%20%26%20helen%20island%20Lose%20My%20Soul%20(feat.%20Boukan%20Records)",
+      "youtube": "https://www.youtube.com/results?search_query=Low%20Jack%20%26%20helen%20island%20Lose%20My%20Soul%20(feat.%20Boukan%20Records)",
+      "apple": "https://music.apple.com/us/album/lose-my-soul-feat-boukan-records-single/6810160129"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/e5/0f/c1e50f7e-464c-cd56-fb65-10c0461e4d8e/18324.jpg/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "billy-woods-snakes-ladders",
+    "type": "album",
+    "artist": "billy woods",
+    "title": "Snakes & Ladders",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=billy%20woods%20Snakes%20%26%20Ladders&item_type=a",
+      "spotify": "https://open.spotify.com/search/billy%20woods%20Snakes%20%26%20Ladders",
+      "soundcloud": "https://soundcloud.com/search?q=billy%20woods%20Snakes%20%26%20Ladders",
+      "youtube": "https://www.youtube.com/results?search_query=billy%20woods%20Snakes%20%26%20Ladders",
+      "deezer": "https://www.deezer.com/album/1129056971"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/faaaf905fba24304f94a55ee25270865/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "billy-woods-gravity",
+    "type": "single",
+    "artist": "billy woods",
+    "title": "Gravity",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=billy%20woods%20Gravity&item_type=a",
+      "spotify": "https://open.spotify.com/search/billy%20woods%20Gravity",
+      "soundcloud": "https://soundcloud.com/search?q=billy%20woods%20Gravity",
+      "youtube": "https://www.youtube.com/results?search_query=billy%20woods%20Gravity",
+      "deezer": "https://www.deezer.com/album/1129029741"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/faaaf905fba24304f94a55ee25270865/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "billy-woods-don-t-say-it-if-it-isn-t-true",
+    "type": "single",
+    "artist": "billy woods",
+    "title": "don't say it if it isn't true",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=billy%20woods%20don't%20say%20it%20if%20it%20isn't%20true&item_type=a",
+      "spotify": "https://open.spotify.com/search/billy%20woods%20don't%20say%20it%20if%20it%20isn't%20true",
+      "soundcloud": "https://soundcloud.com/search?q=billy%20woods%20don't%20say%20it%20if%20it%20isn't%20true",
+      "youtube": "https://www.youtube.com/results?search_query=billy%20woods%20don't%20say%20it%20if%20it%20isn't%20true",
+      "deezer": "https://www.deezer.com/album/1129029851"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/faaaf905fba24304f94a55ee25270865/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "billy-woods-deadbolts",
+    "type": "single",
+    "artist": "billy woods",
+    "title": "Deadbolts",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=billy%20woods%20Deadbolts&item_type=a",
+      "spotify": "https://open.spotify.com/search/billy%20woods%20Deadbolts",
+      "soundcloud": "https://soundcloud.com/search?q=billy%20woods%20Deadbolts",
+      "youtube": "https://www.youtube.com/results?search_query=billy%20woods%20Deadbolts",
+      "deezer": "https://www.deezer.com/album/1129030461"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/faaaf905fba24304f94a55ee25270865/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "billy-woods-nightswim",
+    "type": "single",
+    "artist": "billy woods",
+    "title": "Nightswim",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=billy%20woods%20Nightswim&item_type=a",
+      "spotify": "https://open.spotify.com/search/billy%20woods%20Nightswim",
+      "soundcloud": "https://soundcloud.com/search?q=billy%20woods%20Nightswim",
+      "youtube": "https://www.youtube.com/results?search_query=billy%20woods%20Nightswim",
+      "deezer": "https://www.deezer.com/album/1129030651"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/faaaf905fba24304f94a55ee25270865/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "faltydl-old-pioneers-escape-death",
+    "type": "single",
+    "artist": "FaltyDL",
+    "title": "Old Pioneers (Escape Death)",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=FaltyDL%20Old%20Pioneers%20(Escape%20Death)&item_type=a",
+      "spotify": "https://open.spotify.com/search/FaltyDL%20Old%20Pioneers%20(Escape%20Death)",
+      "soundcloud": "https://soundcloud.com/search?q=FaltyDL%20Old%20Pioneers%20(Escape%20Death)",
+      "youtube": "https://www.youtube.com/results?search_query=FaltyDL%20Old%20Pioneers%20(Escape%20Death)",
+      "deezer": "https://www.deezer.com/album/1068138971"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/b66dba44b894eb32bb577eb623319a38/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "faltydl-new-pioneers",
+    "type": "single",
+    "artist": "FaltyDL",
+    "title": "New Pioneers",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=FaltyDL%20New%20Pioneers&item_type=a",
+      "spotify": "https://open.spotify.com/search/FaltyDL%20New%20Pioneers",
+      "soundcloud": "https://soundcloud.com/search?q=FaltyDL%20New%20Pioneers",
+      "youtube": "https://www.youtube.com/results?search_query=FaltyDL%20New%20Pioneers",
+      "deezer": "https://www.deezer.com/album/1068139031"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/c6bbdda810fb81100b1facc88df22e6e/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "dj-seinfeld-modern-dystopia",
+    "type": "album",
+    "artist": "DJ Seinfeld",
+    "title": "Modern Dystopia",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=DJ%20Seinfeld%20Modern%20Dystopia&item_type=a",
+      "spotify": "https://open.spotify.com/search/DJ%20Seinfeld%20Modern%20Dystopia",
+      "soundcloud": "https://soundcloud.com/search?q=DJ%20Seinfeld%20Modern%20Dystopia",
+      "youtube": "https://www.youtube.com/results?search_query=DJ%20Seinfeld%20Modern%20Dystopia",
+      "deezer": "https://www.deezer.com/album/1137502771"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/911cba9d1e81f1efb4842fe2d8f8afb8/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "cousin-",
+    "type": "album",
+    "artist": "Cousin",
+    "title": "あっ",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Cousin%20%E3%81%82%E3%81%A3&item_type=a",
+      "spotify": "https://open.spotify.com/search/Cousin%20%E3%81%82%E3%81%A3",
+      "soundcloud": "https://soundcloud.com/search?q=Cousin%20%E3%81%82%E3%81%A3",
+      "youtube": "https://www.youtube.com/results?search_query=Cousin%20%E3%81%82%E3%81%A3",
+      "deezer": "https://www.deezer.com/album/1110155252"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/792f79ad4884664daa7a0acb5cbc0185/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "oklou-the-swirl-ahead",
+    "type": "single",
+    "artist": "Oklou",
+    "title": "the swirl ahead",
+    "label": "",
+    "releaseDate": "2026-11-11",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Oklou%20the%20swirl%20ahead&item_type=a",
+      "spotify": "https://open.spotify.com/search/Oklou%20the%20swirl%20ahead",
+      "soundcloud": "https://soundcloud.com/search?q=Oklou%20the%20swirl%20ahead",
+      "youtube": "https://www.youtube.com/results?search_query=Oklou%20the%20swirl%20ahead",
+      "deezer": "https://www.deezer.com/album/1139898721"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/3f686722af9c77d4ee853a18b77a3069/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "kosmos-unboxing-aesthetic-vol-1",
+    "type": "ep",
+    "artist": "KOSMOS",
+    "title": "Unboxing & Aesthetic, Vol. 1",
+    "label": "",
+    "releaseDate": "2026-11-10",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=KOSMOS%20Unboxing%20%26%20Aesthetic%2C%20Vol.%201&item_type=a",
+      "spotify": "https://open.spotify.com/search/KOSMOS%20Unboxing%20%26%20Aesthetic%2C%20Vol.%201",
+      "soundcloud": "https://soundcloud.com/search?q=KOSMOS%20Unboxing%20%26%20Aesthetic%2C%20Vol.%201",
+      "youtube": "https://www.youtube.com/results?search_query=KOSMOS%20Unboxing%20%26%20Aesthetic%2C%20Vol.%201",
+      "deezer": "https://www.deezer.com/album/1143009671"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/b9c11a1a98665494b28a6c57ba581b82/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "dean-blunt-wotless",
+    "type": "single",
+    "artist": "Dean Blunt",
+    "title": "wotless",
+    "label": "WORLD MUSIC",
+    "releaseDate": "2026-11-08",
+    "description": "",
+    "tags": [
+      "alternative"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Dean%20Blunt%20wotless&item_type=a",
+      "spotify": "https://open.spotify.com/search/Dean%20Blunt%20wotless",
+      "soundcloud": "https://soundcloud.com/search?q=Dean%20Blunt%20wotless",
+      "youtube": "https://www.youtube.com/results?search_query=Dean%20Blunt%20wotless",
+      "apple": "https://music.apple.com/us/album/wotless-single/6831605456"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/e1/45/7ce145dd-238f-b5e4-3890-5134bb4ea59a/889030411051.png/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "perila-daniela-huerta-spiratio-somnii",
+    "type": "single",
+    "artist": "Perila & Daniela Huerta",
+    "title": "Spiratio Somnii",
+    "label": "Melantónia",
+    "releaseDate": "2026-11-06",
+    "description": "",
+    "tags": [
+      "ambient"
+    ],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Perila%20%26%20Daniela%20Huerta%20Spiratio%20Somnii&item_type=a",
+      "spotify": "https://open.spotify.com/search/Perila%20%26%20Daniela%20Huerta%20Spiratio%20Somnii",
+      "soundcloud": "https://soundcloud.com/search?q=Perila%20%26%20Daniela%20Huerta%20Spiratio%20Somnii",
+      "youtube": "https://www.youtube.com/results?search_query=Perila%20%26%20Daniela%20Huerta%20Spiratio%20Somnii",
+      "apple": "https://music.apple.com/us/album/spiratio-somnii/6831138373"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/f0/54/22f054f1-095e-7609-71f2-0cfd0a658467/880918282701.jpg/600x600bb.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "tiga-pleasure-from-the-bass-rooleh-remix",
+    "type": "single",
+    "artist": "Tiga",
+    "title": "Pleasure From The Bass (Rooléh Remix)",
+    "label": "",
+    "releaseDate": "2026-11-06",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Tiga%20Pleasure%20From%20The%20Bass%20(Rool%C3%A9h%20Remix)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Tiga%20Pleasure%20From%20The%20Bass%20(Rool%C3%A9h%20Remix)",
+      "soundcloud": "https://soundcloud.com/search?q=Tiga%20Pleasure%20From%20The%20Bass%20(Rool%C3%A9h%20Remix)",
+      "youtube": "https://www.youtube.com/results?search_query=Tiga%20Pleasure%20From%20The%20Bass%20(Rool%C3%A9h%20Remix)",
+      "deezer": "https://www.deezer.com/album/1120388782"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/544ea78b46c44152b4e7ff562ebdb94c/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "baauer-one-last-time-rustie-remix",
+    "type": "single",
+    "artist": "Baauer",
+    "title": "One Last Time (Rustie Remix)",
+    "label": "",
+    "releaseDate": "2026-11-04",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Baauer%20One%20Last%20Time%20(Rustie%20Remix)&item_type=a",
+      "spotify": "https://open.spotify.com/search/Baauer%20One%20Last%20Time%20(Rustie%20Remix)",
+      "soundcloud": "https://soundcloud.com/search?q=Baauer%20One%20Last%20Time%20(Rustie%20Remix)",
+      "youtube": "https://www.youtube.com/results?search_query=Baauer%20One%20Last%20Time%20(Rustie%20Remix)",
+      "deezer": "https://www.deezer.com/album/1111972482"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/f7c97ca240810d80b618df5669a457f2/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "olof-dreijer-shisandra-replanted",
+    "type": "single",
+    "artist": "Olof Dreijer",
+    "title": "Shisandra Replanted",
+    "label": "",
+    "releaseDate": "2026-11-04",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Olof%20Dreijer%20Shisandra%20Replanted&item_type=a",
+      "spotify": "https://open.spotify.com/search/Olof%20Dreijer%20Shisandra%20Replanted",
+      "soundcloud": "https://soundcloud.com/search?q=Olof%20Dreijer%20Shisandra%20Replanted",
+      "youtube": "https://www.youtube.com/results?search_query=Olof%20Dreijer%20Shisandra%20Replanted",
+      "deezer": "https://www.deezer.com/album/1121399742"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/6917ffdf71363ec8e47bccdad950b19f/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "palms-trax-come-back-around",
+    "type": "single",
+    "artist": "Palms Trax",
+    "title": "Come Back Around",
+    "label": "",
+    "releaseDate": "2026-11-04",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Palms%20Trax%20Come%20Back%20Around&item_type=a",
+      "spotify": "https://open.spotify.com/search/Palms%20Trax%20Come%20Back%20Around",
+      "soundcloud": "https://soundcloud.com/search?q=Palms%20Trax%20Come%20Back%20Around",
+      "youtube": "https://www.youtube.com/results?search_query=Palms%20Trax%20Come%20Back%20Around",
+      "deezer": "https://www.deezer.com/album/1110162822"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/4d644e2388047efd7ba4d29393372a63/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "weval-run",
+    "type": "single",
+    "artist": "Weval",
+    "title": "Run",
+    "label": "",
+    "releaseDate": "2026-11-03",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Weval%20Run&item_type=a",
+      "spotify": "https://open.spotify.com/search/Weval%20Run",
+      "soundcloud": "https://soundcloud.com/search?q=Weval%20Run",
+      "youtube": "https://www.youtube.com/results?search_query=Weval%20Run",
+      "deezer": "https://www.deezer.com/album/1112077742"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/da6457677d650f6eff1a8226fc920aa1/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "kosmos-letting-go",
+    "type": "single",
+    "artist": "KOSMOS",
+    "title": "Letting Go",
+    "label": "",
+    "releaseDate": "2026-11-01",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=KOSMOS%20Letting%20Go&item_type=a",
+      "spotify": "https://open.spotify.com/search/KOSMOS%20Letting%20Go",
+      "soundcloud": "https://soundcloud.com/search?q=KOSMOS%20Letting%20Go",
+      "youtube": "https://www.youtube.com/results?search_query=KOSMOS%20Letting%20Go",
+      "deezer": "https://www.deezer.com/album/1140639781"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/ed4af65430b7337d0b3087ba59de4d8c/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "kosmos-letting-you-go",
+    "type": "single",
+    "artist": "KOSMOS",
+    "title": "Letting you go",
+    "label": "",
+    "releaseDate": "2026-11-01",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=KOSMOS%20Letting%20you%20go&item_type=a",
+      "spotify": "https://open.spotify.com/search/KOSMOS%20Letting%20you%20go",
+      "soundcloud": "https://soundcloud.com/search?q=KOSMOS%20Letting%20you%20go",
+      "youtube": "https://www.youtube.com/results?search_query=KOSMOS%20Letting%20you%20go",
+      "deezer": "https://www.deezer.com/album/1144753241"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/d5c2c3c3d9f93e41a2aef07bc17a1e11/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
+    "id": "cinna-peyghamy-the-past-is-particle-the-future-is-wave",
+    "type": "ep",
+    "artist": "Cinna Peyghamy",
+    "title": "The Past Is Particle, The Future Is Wave",
+    "label": "",
+    "releaseDate": "2026-11-01",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/search?q=Cinna%20Peyghamy%20The%20Past%20Is%20Particle%2C%20The%20Future%20Is%20Wave&item_type=a",
+      "spotify": "https://open.spotify.com/search/Cinna%20Peyghamy%20The%20Past%20Is%20Particle%2C%20The%20Future%20Is%20Wave",
+      "soundcloud": "https://soundcloud.com/search?q=Cinna%20Peyghamy%20The%20Past%20Is%20Particle%2C%20The%20Future%20Is%20Wave",
+      "youtube": "https://www.youtube.com/results?search_query=Cinna%20Peyghamy%20The%20Past%20Is%20Particle%2C%20The%20Future%20Is%20Wave",
+      "deezer": "https://www.deezer.com/album/1140576511"
+    },
+    "embed": null,
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://cdn-images.dzcdn.net/images/cover/7b22cb5f37c091c072deb35afc5efc6b/1000x1000-000000-80-0-0.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  },
+  {
     "id": "coil-gold-is-the-metal-with-the-broadest-shoulders-2026-remaster",
     "type": "album",
     "artist": "Coil",
@@ -46020,29 +47154,7 @@
     "status": "pending",
     "approvedAt": null,
     "coverImageUrl": "https://i.discogs.com/jiAEezOJg3AJGVpPm9QvQuEkFAtN_SwdsuJEfPVDSxE/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0OTI2/MzY1LTE3NTYyMDQw/NDYtMTU5Mi5qcGVn.jpeg",
-    "cover": {
-      "bg": "#111110",
-      "fg": "#f2efe8",
-      "motif": "disc"
-    },
-    "pressMentions": []
-  },
-  {
-    "id": "dj-anderson-do-paraiso-queridao",
-    "type": "album",
-    "artist": "DJ Anderson Do Paraiso",
-    "title": "Queridão",
-    "label": "Nyege Nyege Tapes",
-    "releaseDate": "2025-01-01",
-    "description": "Seventeen tracks of Belo Horizonte bruxaria funk landing on Nyege Nyege, all metallic percussion, sub pressure and the eerie negative space the style is built around. For anyone tracking the label's ongoing interest in regional club dialects.",
-    "tags": [
-      "electronic"
-    ],
-    "links": {
-      "bandcamp": "https://nyegenyegetapes.bandcamp.com/album/querid-o",
-      "spotify": "https://open.spotify.com/search/DJ%20Anderson%20Do%20Paraiso%20Querid%C3%A3o",
-      "soundcloud": "https://soundcloud.com/search?q=DJ%20Anderson%20Do%20Paraiso%20Querid%C3%A3o",
-      "youtube": "https://www.youtube.com/results?search_query=DJ%20Anderson%20Do%20Paraiso%20Querid%C3%A3o",
+    "covDo%20Paraiso%20Querid%C3%A3o",
       "deezer": "https://www.deezer.com/album/532479002",
       "tidal": "https://tidal.com/album/338893111"
     },
@@ -60034,6 +61146,35 @@
     "type": "album",
     "artist": "Terron",
     "title": "Whities 001",
+    "label": "AD 93",
+    "releaseDate": "2014-02-17",
+    "description": "",
+    "tags": [],
+    "links": {
+      "bandcamp": "https://bandcamp.com/album/52780932",
+      "spotify": "https://open.spotify.com/search/Terron%20Whities%20001",
+      "soundcloud": "https://soundcloud.com/search?q=Terron%20Whities%20001",
+      "youtube": "https://www.youtube.com/results?search_query=Terron%20Whities%20001",
+      "deezer": "https://www.deezer.com/album/11027676",
+      "apple": "https://music.apple.com/us/album/whities-001-single/1031047363?uo=4"
+    },
+    "embed": {
+      "provider": "apple",
+      "src": "https://embed.music.apple.com/us/album/1031047363?theme=light",
+      "height": 450
+    },
+    "musicVideoUrl": null,
+    "status": "pending",
+    "approvedAt": null,
+    "coverImageUrl": "https://f4.bcbits.com/img/a2521683165_10.jpg",
+    "cover": {
+      "bg": "#111110",
+      "fg": "#f2efe8",
+      "motif": "disc"
+    },
+    "pressMentions": []
+  }
+] "Whities 001",
     "label": "AD 93",
     "releaseDate": "2014-02-17",
     "description": "",
